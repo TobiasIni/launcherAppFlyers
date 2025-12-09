@@ -1,0 +1,27 @@
+{
+  "name": "launcher-appsflyer",
+  "version": "1.0.0",
+  "description": "Launcher de aplicaciones para AppsFlyer con soporte para juegos locales y UWP",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": [
+    "electron",
+    "launcher",
+    "kiosk",
+    "appsflyer",
+    "games"
+  ],
+  "author": "AppsFlyer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TobiasIni/launcherAppFlyers.git"
+  },
+  "dependencies": {
+    "electron": "^latest"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Launcher</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BOTÓN CERRAR (CRUZ ROJA) -->
+<button id="btn-close-app-top" class="btn-close-top" title="Cerrar aplicación">
+    <span class="close-icon"></span>
+</button>
+
+<div class="container">
+
+    <!-- LOGO -->
+    <img src="../public/Appsflyer.png" alt="Logo" class="logo"> <!-- reemplazalo con tu imagen -->
+
+
+    <!-- BOTONES -->
+    <div class="menu">
+
+        <div class="card" id="btn-ruleta">
+            <img src="../public/angrybirds.webp" class="icon">
+            <span>Angry Birds</span>
+        </div>
+
+        <div class="card" id="btn-juegos">
+            <img src="../public/Candycrush.png" class="icon">
+            <span>Candy Crush</span>
+        </div>
+        
+
+    </div>
+    <div class="justify-center">
+        <img src="../public/estrellas.png" alt="Logo" class="logo-estrellas">
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer-text text-black">
+        MAKE IT WORK,<br>
+        MAKE IT BETTER
+    </div>
+
+</div>
+
+<!-- MODAL DE CONFIRMACIÓN -->
+<div id="modal-confirm-close" class="modal-overlay">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Confirmación</h2>
+        </div>
+        <div class="modal-body">
+            <p>¿Estás seguro que querés cerrar la aplicación?</p>
+        </div>
+        <div class="modal-footer">
+            <button id="btn-confirm-close" class="btn-modal btn-continue">Continuar</button>
+            <button id="btn-cancel-close" class="btn-modal btn-cancel">Cancelar</button>
+        </div>
+    </div>
+</div>
+
+<script src="launcher.js"></script>
+
+</body>
+</html>
